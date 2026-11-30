@@ -11,98 +11,98 @@ Pune and Ahmedabad**, once a day and commits the result to this repository. The 
 ## Today's air quality
 
 <!-- AQI:START -->
-**Latest reading (US AQI, 24-hour based):** worst **Delhi** 228 🟣 Very Unhealthy · cleanest **Bengaluru** 87 🟡 Moderate · 2 of 8 cities Unhealthy or worse.
+**Latest reading (US AQI, 24-hour based):** worst **Delhi** 231 🟣 Very Unhealthy · cleanest **Chennai** 89 🟡 Moderate · 2 of 8 cities Unhealthy or worse.
 
-**Forecast for 2026-11-30** (CAMS, full-day mean US AQI): Delhi 236 🟣 · Mumbai 166 🔴 · Bengaluru 90 🟡 · Kolkata 134 🟠 · Chennai 97 🟡 · Hyderabad 105 🟠 · Pune 110 🟠 · Ahmedabad 106 🟠
+**Forecast for 2026-12-01** (CAMS, full-day mean US AQI): Delhi 223 🟣 · Mumbai 178 🔴 · Bengaluru 84 🟡 · Kolkata 149 🟠 · Chennai 62 🟡 · Hyderabad 104 🟠 · Pune 137 🟠 · Ahmedabad 127 🟠
 
-**Category changes in the last 24 h** (IST, [full log](data/aqi_events.csv)): Bengaluru Good → 🟡 Moderate (22:30) · Mumbai Unhealthy → 🟠 Unhealthy for Sensitive Groups (05:30) · Kolkata Unhealthy → 🟠 Unhealthy for Sensitive Groups (05:30)
+**Category changes in the last 24 h:** none.
 
-**Latest snapshot: 2026-11-29** (fetched 17:23 IST · 68 days collected)
+**Latest snapshot: 2026-11-30** (fetched 19:04 IST · 69 days collected)
 
 | City | US AQI | Category | vs prev. | PM2.5 (µg/m³) | PM10 (µg/m³) | NO₂ (µg/m³) | O₃ (µg/m³) |
 |---|--:|---|:-:|--:|--:|--:|--:|
-| Delhi | 228 | 🟣 Very Unhealthy | ▼ 24 | 87.3 | 89.2 | 63.6 | 127 |
-| Mumbai | 176 | 🔴 Unhealthy | ▼ 5 | 50.2 | 52.4 | 26.4 | 203 |
-| Bengaluru | 87 | 🟡 Moderate | ▲ 31 | 28.2 | 30.2 | 11.1 | 118 |
-| Kolkata | 127 | 🟠 Unhealthy for Sensitive Groups | ▼ 27 | 30.7 | 30.9 | 17.4 | 131 |
-| Chennai | 102 | 🟠 Unhealthy for Sensitive Groups | ▲ 21 | 39.2 | 46.6 | 4.5 | 116 |
-| Hyderabad | 96 | 🟡 Moderate | ▼ 25 | 27.1 | 28.5 | 4.2 | 128 |
-| Pune | 120 | 🟠 Unhealthy for Sensitive Groups | ▲ 27 | 36.3 | 37.5 | 3.8 | 138 |
-| Ahmedabad | 97 | 🟡 Moderate | ▼ 11 | 43 | 44.2 | 7.4 | 139 |
+| Delhi | 231 | 🟣 Very Unhealthy | ▲ 3 | 143 | 144.4 | 106 | 53 |
+| Mumbai | 224 | 🟣 Very Unhealthy | ▲ 48 | 111.3 | 112.9 | 89.9 | 227 |
+| Bengaluru | 95 | 🟡 Moderate | ▲ 8 | 34 | 36.4 | 30.4 | 76 |
+| Kolkata | 108 | 🟠 Unhealthy for Sensitive Groups | ▼ 19 | 66.4 | 67.5 | 48.2 | 66 |
+| Chennai | 89 | 🟡 Moderate | ▼ 13 | 23 | 28.8 | 6.1 | 91 |
+| Hyderabad | 116 | 🟠 Unhealthy for Sensitive Groups | ▲ 20 | 34.8 | 35.5 | 23.2 | 85 |
+| Pune | 144 | 🟠 Unhealthy for Sensitive Groups | ▲ 24 | 54.1 | 55.4 | 13.9 | 114 |
+| Ahmedabad | 107 | 🟠 Unhealthy for Sensitive Groups | ▲ 10 | 42.7 | 43.4 | 25.5 | 97 |
 
 <sub>The US AQI follows the EPA method: PM2.5 and PM10 enter as 24-hour rolling averages (O₃ as 8-hour), so it lags the PM columns, which are this hour's concentrations. A city can read Unhealthy after a smoggy night while its PM is already low. vs prev.: change since the previous snapshot; “–” when there is none or the two were taken more than 3 h apart in time of day. O₃ is the model's value, which runs well above ground measurements over India (see [Caveats](#caveats)).</sub>
 
-**Full day 2026-11-28** (mean of 24 hourly values — comparable across days, unlike the single snapshot above)
+**Full day 2026-11-29** (mean of 24 hourly values — comparable across days, unlike the single snapshot above)
 
 | City | Mean AQI | Category | Peak AQI | 7-day mean | Mean PM2.5 (µg/m³) | India AQI¹ |
 |---|--:|---|--:|--:|--:|---|
-| Delhi | 246 | 🟣 Very Unhealthy | 254 | 201 | 177 | 344 Very Poor · PM2.5 |
-| Mumbai | 166 | 🔴 Unhealthy | 206 | 177 | 45.4 | 76 Satisfactory · PM2.5 |
-| Bengaluru | 55 | 🟡 Moderate | 66 | 74 | 17.7 | 30 Good · PM2.5 |
-| Kolkata | 166 | 🔴 Unhealthy | 196 | 150 | 50.2 | 84 Satisfactory · PM2.5 |
-| Chennai | 70 | 🟡 Moderate | 91 | 65 | 31.1 | 52 Satisfactory · PM2.5 |
-| Hyderabad | 112 | 🟠 Unhealthy for Sensitive Groups | 124 | 90 | 43.8 | 73 Satisfactory · PM2.5 |
-| Pune | 101 | 🟠 Unhealthy for Sensitive Groups | 121 | 128 | 34.7 | 58 Satisfactory · PM2.5 |
-| Ahmedabad | 111 | 🟠 Unhealthy for Sensitive Groups | 133 | 132 | 37.3 | 62 Satisfactory · PM2.5 |
+| Delhi | 237 | 🟣 Very Unhealthy | 251 | 203 | 154.7 | 327 Very Poor · PM2.5 |
+| Mumbai | 136 | 🟠 Unhealthy for Sensitive Groups | 203 | 168 | 44.5 | 74 Satisfactory · PM2.5 |
+| Bengaluru | 76 | 🟡 Moderate | 91 | 62 | 27.6 | 46 Good · PM2.5 |
+| Kolkata | 118 | 🟠 Unhealthy for Sensitive Groups | 137 | 157 | 38.2 | 64 Satisfactory · PM2.5 |
+| Chennai | 101 | 🟠 Unhealthy for Sensitive Groups | 104 | 58 | 37 | 62 Satisfactory · PM2.5 |
+| Hyderabad | 103 | 🟠 Unhealthy for Sensitive Groups | 121 | 87 | 33.3 | 55 Satisfactory · PM2.5 |
+| Pune | 113 | 🟠 Unhealthy for Sensitive Groups | 127 | 122 | 46.4 | 77 Satisfactory · PM2.5 |
+| Ahmedabad | 99 | 🟡 Moderate | 104 | 124 | 32.4 | 54 Satisfactory · PM2.5 |
 
 <sub>¹ India's National AQI (CPCB) scale: Good ≤ 50 · Satisfactory ≤ 100 · Moderate ≤ 200 · Poor ≤ 300 · Very Poor ≤ 400 · Severe. Computed from the day's mean PM2.5, PM10 and NO₂ (3 of CPCB's 8 pollutants, its minimum), labelled with the pollutant that sets it. ² marks a day with fewer than 3. Ozone is left out: the CAMS model's surface ozone runs far above ground measurements over India, and would make O₃ the main pollutant almost every day. The India figure often reads better than the US one because US breakpoints are stricter (PM2.5 is "Good" only up to 9 µg/m³ in the US, vs 30 in India).</sub>
 
 **Health (CPCB):**
 - **Delhi**, Very Poor: May cause respiratory illness on prolonged exposure. Effects may be more pronounced in people with lung and heart diseases.
 
-**Last 30 days** (2026-10-30 to 2026-11-28, full-day means · 30 days of data): days in each category
+**Last 30 days** (2026-10-31 to 2026-11-29, full-day means · 30 days of data): days in each category
 
 | City | 🟢 Good | 🟡 Moderate | 🟠 USG | 🔴 Unhealthy | 🟣 V. Unhealthy | 🟤 Hazardous | Mean | Worst day |
 |---|--:|--:|--:|--:|--:|--:|--:|---|
-| Delhi | · | 1 | 1 | 17 | 11 | · | 189 | 273 on 2026-11-13 |
+| Delhi | · | · | 1 | 17 | 12 | · | 194 | 273 on 2026-11-13 |
 | Mumbai | · | · | 2 | 27 | 1 | · | 174 | 202 on 2026-11-22 |
 | Bengaluru | 2 | 16 | 10 | 2 | · | · | 90 | 154 on 2026-11-22 |
-| Kolkata | · | 7 | 4 | 11 | 8 | · | 158 | 276 on 2026-11-16 |
-| Chennai | 6 | 11 | 9 | 4 | · | · | 94 | 162 on 2026-11-20 |
-| Hyderabad | 2 | 13 | 14 | 1 | · | · | 99 | 151 on 2026-11-19 |
-| Pune | · | 10 | 17 | 3 | · | · | 115 | 155 on 2026-11-22 |
-| Ahmedabad | · | 14 | 15 | 1 | · | · | 109 | 152 on 2026-11-22 |
+| Kolkata | · | 6 | 5 | 11 | 8 | · | 160 | 276 on 2026-11-16 |
+| Chennai | 6 | 11 | 9 | 4 | · | · | 93 | 162 on 2026-11-20 |
+| Hyderabad | 2 | 12 | 15 | 1 | · | · | 99 | 151 on 2026-11-19 |
+| Pune | · | 9 | 18 | 3 | · | · | 116 | 155 on 2026-11-22 |
+| Ahmedabad | · | 14 | 15 | 1 | · | · | 110 | 152 on 2026-11-22 |
 
-**Last 30 days on India's scale** (2026-10-30 to 2026-11-28, CPCB categories from PM2.5, PM10 and NO₂): days in each category, and which pollutant set the index how often
+**Last 30 days on India's scale** (2026-10-31 to 2026-11-29, CPCB categories from PM2.5, PM10 and NO₂): days in each category, and which pollutant set the index how often
 
 | City | Good | Satisfactory | Moderate | Poor | Very Poor | Severe | Main pollutants |
 |---|--:|--:|--:|--:|--:|--:|---|
-| Delhi | 1 | · | 9 | 8 | 12 | · | PM2.5 29 · PM10 1 |
+| Delhi | · | · | 9 | 8 | 13 | · | PM2.5 29 · PM10 1 |
 | Mumbai | · | 16 | 13 | 1 | · | · | PM2.5 30 |
-| Bengaluru | 15 | 14 | 1 | · | · | · | PM2.5 24 · NO₂ 6 |
-| Kolkata | 5 | 5 | 8 | 5 | 7 | · | PM2.5 30 |
+| Bengaluru | 16 | 13 | 1 | · | · | · | PM2.5 24 · NO₂ 6 |
+| Kolkata | 4 | 6 | 8 | 5 | 7 | · | PM2.5 30 |
 | Chennai | 14 | 13 | 3 | · | · | · | PM2.5 29 · NO₂ 1 |
-| Hyderabad | 10 | 20 | · | · | · | · | PM2.5 30 |
-| Pune | 4 | 24 | 2 | · | · | · | PM2.5 30 |
-| Ahmedabad | 7 | 22 | 1 | · | · | · | PM2.5 30 |
+| Hyderabad | 9 | 21 | · | · | · | · | PM2.5 30 |
+| Pune | 3 | 25 | 2 | · | · | · | PM2.5 30 |
+| Ahmedabad | 6 | 23 | 1 | · | · | · | PM2.5 30 |
 
-**Forecast check** (2026-10-30 to 2026-11-28): the day-ahead full-day mean US AQI vs the day's actual mean
+**Forecast check** (2026-10-31 to 2026-11-29): the day-ahead full-day mean US AQI vs the day's actual mean
 
 | City | Days | Mean error | Bias | Category right |
 |---|--:|--:|--:|--:|
 | Delhi | 30 | 9 | -5 | 87% |
-| Mumbai | 30 | 6 | -2 | 87% |
+| Mumbai | 30 | 7 | -1 | 83% |
 | Bengaluru | 30 | 7 | +1 | 90% |
 | Kolkata | 30 | 12 | +4 | 80% |
-| Chennai | 30 | 4 | -1 | 100% |
+| Chennai | 30 | 5 | -1 | 100% |
 | Hyderabad | 30 | 7 | -1 | 87% |
-| Pune | 30 | 12 | -10 | 63% |
-| Ahmedabad | 30 | 5 | -0 | 80% |
+| Pune | 30 | 12 | -11 | 63% |
+| Ahmedabad | 30 | 5 | -1 | 77% |
 
 <sub>Bias > 0: the forecast ran high. Both sides are CAMS output (the actual is the model's hourly values fetched after the day ended), so this shows how much the forecast moved, not accuracy against ground stations. Cities need 7+ days to be listed.</sub>
 
-**Time of day** (2026-10-30 to 2026-11-28, IST): the 3-hour stretches with the lowest and highest mean PM2.5
+**Time of day** (2026-10-31 to 2026-11-29, IST): the 3-hour stretches with the lowest and highest mean PM2.5
 
 | City | Cleanest (µg/m³) | Worst (µg/m³) | Worst ÷ cleanest |
 |---|---|---|--:|
-| Delhi | 13:00–16:00 (66) | 21:00–00:00 (141) | 2.1× |
-| Mumbai | 02:00–05:00 (54) | 15:00–18:00 (74) | 1.4× |
+| Delhi | 13:00–16:00 (67) | 21:00–00:00 (146) | 2.2× |
+| Mumbai | 02:00–05:00 (53) | 15:00–18:00 (75) | 1.4× |
 | Bengaluru | 13:00–16:00 (21) | 20:00–23:00 (36) | 1.7× |
-| Kolkata | 13:00–16:00 (59) | 21:00–00:00 (104) | 1.8× |
+| Kolkata | 13:00–16:00 (59) | 21:00–00:00 (105) | 1.8× |
 | Chennai | 11:00–14:00 (30) | 17:00–20:00 (33) | 1.1× |
 | Hyderabad | 14:00–17:00 (27) | 05:00–08:00 (38) | 1.4× |
-| Pune | 14:00–17:00 (28) | 22:00–01:00 (52) | 1.8× |
-| Ahmedabad | 14:00–17:00 (29) | 21:00–00:00 (50) | 1.7× |
+| Pune | 14:00–17:00 (29) | 22:00–01:00 (52) | 1.8× |
+| Ahmedabad | 14:00–17:00 (30) | 21:00–00:00 (50) | 1.7× |
 
 <sub>From CAMS hourly PM2.5: the model's daily cycle (night-time inversions, traffic), not street-level readings. Hourly US AQI isn't used here: it's built from 24-hour PM averages, so it barely changes within a day.</sub>
 
