@@ -11,6 +11,8 @@ Pune and Ahmedabad**, once a day and commits the result to this repository. The 
 ## Today's air quality
 
 <!-- AQI:START -->
+> ⚠️ **Data may be out of date:** the latest snapshot is from 2026-12-08, 1 day ago. The daily job may be failing; see [Actions](../../actions/workflows/daily.yml).
+
 **Latest reading (US AQI, 24-hour based):** worst **Kolkata** 231 🟣 Very Unhealthy · cleanest **Ahmedabad** 88 🟡 Moderate · 2 of 8 cities Unhealthy or worse.
 
 **Forecast for 2026-12-09** (CAMS, full-day mean US AQI): Delhi 145 🟠 · Mumbai 156 🔴 · Bengaluru 85 🟡 · Kolkata 198 🔴 · Chennai 140 🟠 · Hyderabad 148 🟠 · Pune 127 🟠 · Ahmedabad 114 🟠
