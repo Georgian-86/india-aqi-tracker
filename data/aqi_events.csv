@@ -284,3 +284,5 @@ time_ist,city,from_category,to_category,us_aqi,pm2_5,pm10,fetched_at_utc
 2026-12-08T16:30,Mumbai,Unhealthy for Sensitive Groups,Unhealthy,178,58.1,66.6,2026-12-08T11:17:58Z
 2026-12-09T04:30,Mumbai,Unhealthy,Unhealthy for Sensitive Groups,107,21.5,21.5,2026-12-08T23:47:39Z
 2026-12-09T17:30,Mumbai,Unhealthy for Sensitive Groups,Unhealthy,196,50.3,56.6,2026-12-09T12:00:20Z
+2026-12-10T08:30,Mumbai,Unhealthy,Unhealthy for Sensitive Groups,127,57.9,60.8,2026-12-10T03:41:37Z
+2026-12-10T08:30,Ahmedabad,Moderate,Unhealthy for Sensitive Groups,115,61.7,76.8,2026-12-10T03:41:37Z
