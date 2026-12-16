@@ -15,7 +15,7 @@ Pune and Ahmedabad**, once a day and commits the result to this repository. The 
 
 **Forecast for 2026-12-17** (CAMS, full-day mean US AQI): Delhi 224 🟣 · Mumbai 153 🔴 · Bengaluru 74 🟡 · Kolkata 236 🟣 · Chennai 87 🟡 · Hyderabad 125 🟠 · Pune 153 🔴 · Ahmedabad 86 🟡
 
-**Category changes in the last 24 h** (IST, [full log](data/aqi_events.csv)): Kolkata Unhealthy → 🟣 Very Unhealthy (07:30)
+**Category changes in the last 24 h** (IST, [full log](data/aqi_events.csv)): Kolkata Unhealthy → 🟣 Very Unhealthy (07:30) · Mumbai Moderate → 🟠 Unhealthy for Sensitive Groups (04:30) · Kolkata Very Unhealthy → 🔴 Unhealthy (04:30) · Hyderabad Moderate → 🟠 Unhealthy for Sensitive Groups (04:30) · Pune Moderate → 🟠 Unhealthy for Sensitive Groups (04:30) · Ahmedabad Moderate → 🟠 Unhealthy for Sensitive Groups (04:30)
 
 **Latest snapshot: 2026-12-16** (fetched 04:30 IST · 85 days collected)
 
