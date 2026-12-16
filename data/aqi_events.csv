@@ -300,3 +300,4 @@ time_ist,city,from_category,to_category,us_aqi,pm2_5,pm10,fetched_at_utc
 2026-12-16T04:30,Hyderabad,Moderate,Unhealthy for Sensitive Groups,127,45.3,50.9,2026-12-15T23:51:46Z
 2026-12-16T04:30,Pune,Moderate,Unhealthy for Sensitive Groups,148,63.8,67.8,2026-12-15T23:51:46Z
 2026-12-16T04:30,Ahmedabad,Moderate,Unhealthy for Sensitive Groups,117,29.8,32.4,2026-12-15T23:51:46Z
+2026-12-16T16:30,Mumbai,Unhealthy for Sensitive Groups,Unhealthy,200,54.4,61.5,2026-12-16T11:56:41Z
