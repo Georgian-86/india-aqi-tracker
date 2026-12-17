@@ -304,3 +304,4 @@ time_ist,city,from_category,to_category,us_aqi,pm2_5,pm10,fetched_at_utc
 2026-12-17T02:30,Kolkata,Unhealthy,Very Unhealthy,213,244.9,247.7,2026-12-16T21:24:46Z
 2026-12-17T06:30,Delhi,Unhealthy,Very Unhealthy,231,202.1,206.3,2026-12-17T01:56:03Z
 2026-12-17T06:30,Ahmedabad,Unhealthy for Sensitive Groups,Moderate,89,16.5,16.7,2026-12-17T01:56:03Z
+2026-12-17T15:30,Pune,Unhealthy for Sensitive Groups,Unhealthy,167,31.3,34.5,2026-12-17T10:35:46Z
