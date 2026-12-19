@@ -312,3 +312,4 @@ time_ist,city,from_category,to_category,us_aqi,pm2_5,pm10,fetched_at_utc
 2026-12-18T18:30,Pune,Unhealthy,Unhealthy for Sensitive Groups,140,46.0,48.4,2026-12-18T13:25:26Z
 2026-12-19T01:30,Mumbai,Unhealthy,Unhealthy for Sensitive Groups,123,49.0,53.3,2026-12-18T20:05:50Z
 2026-12-19T20:30,Mumbai,Unhealthy for Sensitive Groups,Very Unhealthy,202,47.1,51.1,2026-12-19T15:12:01Z
+2026-12-20T00:30,Mumbai,Very Unhealthy,Unhealthy,152,47.6,49.8,2026-12-19T19:19:32Z
