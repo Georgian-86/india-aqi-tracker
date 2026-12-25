@@ -322,3 +322,6 @@ time_ist,city,from_category,to_category,us_aqi,pm2_5,pm10,fetched_at_utc
 2026-12-25T00:30,Delhi,Hazardous,Very Unhealthy,262,137.4,143.9,2026-12-24T19:15:47Z
 2026-12-25T06:30,Chennai,Unhealthy for Sensitive Groups,Moderate,87,30.5,37.5,2026-12-25T01:52:08Z
 2026-12-25T06:30,Ahmedabad,Unhealthy for Sensitive Groups,Moderate,86,14.4,15.3,2026-12-25T01:52:08Z
+2026-12-26T00:30,Delhi,Very Unhealthy,Unhealthy,189,105.2,108.0,2026-12-25T19:02:37Z
+2026-12-26T00:30,Mumbai,Unhealthy,Unhealthy for Sensitive Groups,135,35.2,39.7,2026-12-25T19:02:37Z
+2026-12-26T00:30,Bengaluru,Unhealthy for Sensitive Groups,Moderate,83,25.0,27.9,2026-12-25T19:02:37Z
