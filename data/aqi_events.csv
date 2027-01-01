@@ -338,3 +338,6 @@ time_ist,city,from_category,to_category,us_aqi,pm2_5,pm10,fetched_at_utc
 2026-12-30T22:30,Ahmedabad,Unhealthy for Sensitive Groups,Moderate,89,32.5,33.3,2026-12-30T17:18:30Z
 2026-12-31T05:30,Mumbai,Unhealthy for Sensitive Groups,Unhealthy,165,84.5,85.4,2026-12-31T00:04:50Z
 2026-12-31T22:30,Chennai,Good,Moderate,66,32.0,39.5,2026-12-31T17:31:08Z
+2027-01-01T12:30,Bengaluru,Good,Moderate,68,26.5,28.3,2027-01-01T07:40:13Z
+2027-01-01T12:30,Chennai,Moderate,Unhealthy for Sensitive Groups,112,67.3,76.6,2027-01-01T07:40:13Z
+2027-01-01T12:30,Pune,Unhealthy for Sensitive Groups,Moderate,89,23.9,25.0,2027-01-01T07:40:13Z
