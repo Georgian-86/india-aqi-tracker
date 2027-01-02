@@ -1,120 +1,120 @@
 {
   "schema_version": 1,
   "snapshot": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "cities": [
       {
         "city": "Delhi",
         "lat": 28.6139,
         "lon": 77.209,
-        "us_aqi": 165.0,
+        "us_aqi": 179.0,
         "us_category": "Unhealthy",
-        "pm2_5": 60.8,
-        "pm10": 61.0,
-        "no2": 30.8,
-        "o3": 122.0,
-        "fetched_at_utc": "2027-01-01T11:00:00Z"
+        "pm2_5": 82.9,
+        "pm10": 83.1,
+        "no2": 33.3,
+        "o3": 108.0,
+        "fetched_at_utc": "2027-01-02T10:18:12Z"
       },
       {
         "city": "Mumbai",
         "lat": 19.076,
         "lon": 72.8777,
-        "us_aqi": 198.0,
+        "us_aqi": 171.0,
         "us_category": "Unhealthy",
-        "pm2_5": 79.9,
-        "pm10": 80.8,
-        "no2": 64.6,
-        "o3": 322.0,
-        "fetched_at_utc": "2027-01-01T11:00:00Z"
+        "pm2_5": 99.9,
+        "pm10": 101.3,
+        "no2": 68.6,
+        "o3": 327.0,
+        "fetched_at_utc": "2027-01-02T10:18:12Z"
       },
       {
         "city": "Bengaluru",
         "lat": 12.9716,
         "lon": 77.5946,
-        "us_aqi": 73.0,
+        "us_aqi": 86.0,
         "us_category": "Moderate",
-        "pm2_5": 24.0,
-        "pm10": 25.7,
-        "no2": 9.1,
-        "o3": 110.0,
-        "fetched_at_utc": "2027-01-01T11:00:00Z"
+        "pm2_5": 24.7,
+        "pm10": 26.5,
+        "no2": 5.2,
+        "o3": 130.0,
+        "fetched_at_utc": "2027-01-02T10:18:12Z"
       },
       {
         "city": "Kolkata",
         "lat": 22.5726,
         "lon": 88.3639,
-        "us_aqi": 197.0,
-        "us_category": "Unhealthy",
-        "pm2_5": 67.5,
-        "pm10": 69.4,
-        "no2": 23.6,
-        "o3": 146.0,
-        "fetched_at_utc": "2027-01-01T11:00:00Z"
+        "us_aqi": 205.0,
+        "us_category": "Very Unhealthy",
+        "pm2_5": 101.3,
+        "pm10": 103.4,
+        "no2": 12.7,
+        "o3": 199.0,
+        "fetched_at_utc": "2027-01-02T10:18:12Z"
       },
       {
         "city": "Chennai",
         "lat": 13.0827,
         "lon": 80.2707,
-        "us_aqi": 130.0,
+        "us_aqi": 138.0,
         "us_category": "Unhealthy for Sensitive Groups",
-        "pm2_5": 70.3,
-        "pm10": 79.6,
-        "no2": 4.2,
-        "o3": 116.0,
-        "fetched_at_utc": "2027-01-01T11:00:00Z"
+        "pm2_5": 48.8,
+        "pm10": 58.6,
+        "no2": 2.3,
+        "o3": 99.0,
+        "fetched_at_utc": "2027-01-02T10:18:12Z"
       },
       {
         "city": "Hyderabad",
         "lat": 17.385,
         "lon": 78.4867,
-        "us_aqi": 104.0,
-        "us_category": "Unhealthy for Sensitive Groups",
-        "pm2_5": 39.2,
-        "pm10": 41.2,
-        "no2": 4.9,
-        "o3": 130.0,
-        "fetched_at_utc": "2027-01-01T11:00:00Z"
+        "us_aqi": 159.0,
+        "us_category": "Unhealthy",
+        "pm2_5": 53.8,
+        "pm10": 56.0,
+        "no2": 3.6,
+        "o3": 151.0,
+        "fetched_at_utc": "2027-01-02T10:18:12Z"
       },
       {
         "city": "Pune",
         "lat": 18.5204,
         "lon": 73.8567,
-        "us_aqi": 92.0,
-        "us_category": "Moderate",
-        "pm2_5": 26.2,
-        "pm10": 27.4,
-        "no2": 2.5,
-        "o3": 143.0,
-        "fetched_at_utc": "2027-01-01T11:00:00Z"
+        "us_aqi": 113.0,
+        "us_category": "Unhealthy for Sensitive Groups",
+        "pm2_5": 35.7,
+        "pm10": 37.5,
+        "no2": 2.0,
+        "o3": 148.0,
+        "fetched_at_utc": "2027-01-02T10:18:12Z"
       },
       {
         "city": "Ahmedabad",
         "lat": 23.0225,
         "lon": 72.5714,
-        "us_aqi": 108.0,
-        "us_category": "Unhealthy for Sensitive Groups",
-        "pm2_5": 45.3,
-        "pm10": 46.7,
-        "no2": 13.5,
-        "o3": 115.0,
-        "fetched_at_utc": "2027-01-01T11:00:00Z"
+        "us_aqi": 88.0,
+        "us_category": "Moderate",
+        "pm2_5": 46.8,
+        "pm10": 48.1,
+        "no2": 11.8,
+        "o3": 145.0,
+        "fetched_at_utc": "2027-01-02T10:18:12Z"
       }
     ]
   },
   "full_day": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "cities": [
       {
         "city": "Delhi",
         "hours": 24,
-        "us_aqi_mean": 155.8,
-        "us_aqi_max": 158.0,
+        "us_aqi_mean": 164.1,
+        "us_aqi_max": 169.0,
         "us_category": "Unhealthy",
-        "pm2_5_mean": 67.7,
-        "pm10_mean": 68.8,
-        "no2_mean": 28.9,
+        "pm2_5_mean": 82.9,
+        "pm10_mean": 84.7,
+        "no2_mean": 26.7,
         "india_aqi": {
-          "index": 126,
+          "index": 176,
           "category": "Moderate",
           "prominent": "PM2.5",
           "pollutants": 3
@@ -123,14 +123,14 @@
       {
         "city": "Mumbai",
         "hours": 24,
-        "us_aqi_mean": 172.9,
-        "us_aqi_max": 201.0,
+        "us_aqi_mean": 189.1,
+        "us_aqi_max": 246.0,
         "us_category": "Unhealthy",
-        "pm2_5_mean": 84.0,
-        "pm10_mean": 85.5,
-        "no2_mean": 44.6,
+        "pm2_5_mean": 81.7,
+        "pm10_mean": 83.2,
+        "no2_mean": 42.7,
         "india_aqi": {
-          "index": 180,
+          "index": 172,
           "category": "Moderate",
           "prominent": "PM2.5",
           "pollutants": 3
@@ -139,14 +139,14 @@
       {
         "city": "Bengaluru",
         "hours": 24,
-        "us_aqi_mean": 51.2,
-        "us_aqi_max": 53.0,
+        "us_aqi_mean": 66.1,
+        "us_aqi_max": 82.0,
         "us_category": "Moderate",
-        "pm2_5_mean": 10.2,
-        "pm10_mean": 12.1,
-        "no2_mean": 10.3,
+        "pm2_5_mean": 26.6,
+        "pm10_mean": 28.3,
+        "no2_mean": 12.2,
         "india_aqi": {
-          "index": 17,
+          "index": 44,
           "category": "Good",
           "prominent": "PM2.5",
           "pollutants": 3
@@ -155,15 +155,15 @@
       {
         "city": "Kolkata",
         "hours": 24,
-        "us_aqi_mean": 225.3,
-        "us_aqi_max": 246.0,
-        "us_category": "Very Unhealthy",
-        "pm2_5_mean": 129.8,
-        "pm10_mean": 132.5,
-        "no2_mean": 21.4,
+        "us_aqi_mean": 197.8,
+        "us_aqi_max": 204.0,
+        "us_category": "Unhealthy",
+        "pm2_5_mean": 119.3,
+        "pm10_mean": 121.6,
+        "no2_mean": 26.2,
         "india_aqi": {
-          "index": 308,
-          "category": "Very Poor",
+          "index": 298,
+          "category": "Poor",
           "prominent": "PM2.5",
           "pollutants": 3
         }
@@ -171,15 +171,15 @@
       {
         "city": "Chennai",
         "hours": 24,
-        "us_aqi_mean": 59.0,
-        "us_aqi_max": 68.0,
-        "us_category": "Moderate",
-        "pm2_5_mean": 19.5,
-        "pm10_mean": 25.2,
-        "no2_mean": 3.7,
+        "us_aqi_mean": 109.7,
+        "us_aqi_max": 150.0,
+        "us_category": "Unhealthy for Sensitive Groups",
+        "pm2_5_mean": 56.2,
+        "pm10_mean": 64.6,
+        "no2_mean": 4.3,
         "india_aqi": {
-          "index": 32,
-          "category": "Good",
+          "index": 94,
+          "category": "Satisfactory",
           "prominent": "PM2.5",
           "pollutants": 3
         }
@@ -187,15 +187,15 @@
       {
         "city": "Hyderabad",
         "hours": 24,
-        "us_aqi_mean": 75.7,
-        "us_aqi_max": 84.0,
+        "us_aqi_mean": 99.7,
+        "us_aqi_max": 123.0,
         "us_category": "Moderate",
-        "pm2_5_mean": 27.2,
-        "pm10_mean": 28.8,
-        "no2_mean": 10.7,
+        "pm2_5_mean": 45.9,
+        "pm10_mean": 47.7,
+        "no2_mean": 10.2,
         "india_aqi": {
-          "index": 45,
-          "category": "Good",
+          "index": 76,
+          "category": "Satisfactory",
           "prominent": "PM2.5",
           "pollutants": 3
         }
@@ -203,14 +203,14 @@
       {
         "city": "Pune",
         "hours": 24,
-        "us_aqi_mean": 98.0,
-        "us_aqi_max": 99.0,
+        "us_aqi_mean": 92.5,
+        "us_aqi_max": 101.0,
         "us_category": "Moderate",
-        "pm2_5_mean": 33.9,
-        "pm10_mean": 35.1,
-        "no2_mean": 27.9,
+        "pm2_5_mean": 35.0,
+        "pm10_mean": 36.3,
+        "no2_mean": 15.8,
         "india_aqi": {
-          "index": 56,
+          "index": 58,
           "category": "Satisfactory",
           "prominent": "PM2.5",
           "pollutants": 3
@@ -219,14 +219,14 @@
       {
         "city": "Ahmedabad",
         "hours": 24,
-        "us_aqi_mean": 85.1,
-        "us_aqi_max": 93.0,
-        "us_category": "Moderate",
-        "pm2_5_mean": 32.7,
-        "pm10_mean": 33.6,
-        "no2_mean": 18.0,
+        "us_aqi_mean": 104.1,
+        "us_aqi_max": 109.0,
+        "us_category": "Unhealthy for Sensitive Groups",
+        "pm2_5_mean": 34.3,
+        "pm10_mean": 35.1,
+        "no2_mean": 19.7,
         "india_aqi": {
-          "index": 55,
+          "index": 57,
           "category": "Satisfactory",
           "prominent": "PM2.5",
           "pollutants": 3
@@ -235,72 +235,72 @@
     ]
   },
   "forecast": {
-    "date": "2027-01-02",
-    "issued": "2027-01-01",
+    "date": "2027-01-03",
+    "issued": "2027-01-02",
     "cities": [
       {
         "city": "Delhi",
-        "us_aqi_mean": 167.3,
-        "us_aqi_max": 171.0,
+        "us_aqi_mean": 183.5,
+        "us_aqi_max": 199.0,
         "us_category": "Unhealthy",
-        "pm2_5_mean": 85.9,
-        "pm10_mean": 87.6
+        "pm2_5_mean": 128.3,
+        "pm10_mean": 133.0
       },
       {
         "city": "Mumbai",
-        "us_aqi_mean": 184.3,
-        "us_aqi_max": 242.0,
+        "us_aqi_mean": 187.5,
+        "us_aqi_max": 247.0,
         "us_category": "Unhealthy",
-        "pm2_5_mean": 76.8,
-        "pm10_mean": 78.1
+        "pm2_5_mean": 77.0,
+        "pm10_mean": 78.4
       },
       {
         "city": "Bengaluru",
-        "us_aqi_mean": 101.2,
-        "us_aqi_max": 111.0,
-        "us_category": "Unhealthy for Sensitive Groups",
-        "pm2_5_mean": 39.6,
-        "pm10_mean": 42.6
+        "us_aqi_mean": 96.8,
+        "us_aqi_max": 105.0,
+        "us_category": "Moderate",
+        "pm2_5_mean": 37.7,
+        "pm10_mean": 40.7
       },
       {
         "city": "Kolkata",
-        "us_aqi_mean": 205.0,
-        "us_aqi_max": 211.0,
+        "us_aqi_mean": 224.4,
+        "us_aqi_max": 231.0,
         "us_category": "Very Unhealthy",
-        "pm2_5_mean": 133.9,
-        "pm10_mean": 135.1
+        "pm2_5_mean": 147.7,
+        "pm10_mean": 150.4
       },
       {
         "city": "Chennai",
-        "us_aqi_mean": 150.6,
-        "us_aqi_max": 156.0,
-        "us_category": "Unhealthy",
-        "pm2_5_mean": 47.4,
-        "pm10_mean": 56.8
+        "us_aqi_mean": 138.9,
+        "us_aqi_max": 142.0,
+        "us_category": "Unhealthy for Sensitive Groups",
+        "pm2_5_mean": 51.5,
+        "pm10_mean": 60.2
       },
       {
         "city": "Hyderabad",
-        "us_aqi_mean": 143.8,
-        "us_aqi_max": 155.0,
-        "us_category": "Unhealthy for Sensitive Groups",
-        "pm2_5_mean": 63.1,
-        "pm10_mean": 65.3
+        "us_aqi_mean": 158.8,
+        "us_aqi_max": 161.0,
+        "us_category": "Unhealthy",
+        "pm2_5_mean": 66.3,
+        "pm10_mean": 69.5
       },
       {
         "city": "Pune",
-        "us_aqi_mean": 97.8,
-        "us_aqi_max": 108.0,
-        "us_category": "Moderate",
-        "pm2_5_mean": 39.2,
-        "pm10_mean": 40.8
+        "us_aqi_mean": 119.5,
+        "us_aqi_max": 128.0,
+        "us_category": "Unhealthy for Sensitive Groups",
+        "pm2_5_mean": 47.1,
+        "pm10_mean": 49.0
       },
       {
         "city": "Ahmedabad",
-        "us_aqi_mean": 92.7,
-        "us_aqi_max": 101.0,
-        "us_category": "Moderate",
-        "pm2_5_mean": 29.7,
-        "pm10_mean": 30.4
+        "us_aqi_mean": 108.7,
+        "us_aqi_max": 114.0,
+        "us_category": "Unhealthy for Sensitive Groups",
+        "pm2_5_mean": 41.6,
+        "pm10_mean": 42.4
       }
     ]
   },
